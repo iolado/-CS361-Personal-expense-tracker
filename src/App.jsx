@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./App.css";
+import MicroserviceDashboard from "./MicroserviceDashboard";
 
 const categories = [
   "Food",
@@ -232,6 +233,9 @@ function App() {
           </div>
         )}
       </section>
+      
+      <MicroserviceDashboard expenses={expenses} />
+      
     </main>
   );
 }
